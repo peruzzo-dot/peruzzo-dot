@@ -33,4 +33,4 @@ Minha stack de estudos e ferramentas que utilizo no dia a dia:
 ---
 
 ### 📫 Vamos nos conectar?
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](COLE_O_LINK_DO_SEU_LINKEDIN_AQUI)
+[![LinkedIn](https://www.linkedin.com/in/vit%C3%B3ria-souza-558723342/)

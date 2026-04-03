@@ -33,4 +33,4 @@ Minha stack de estudos e ferramentas que utilizo no dia a dia:
 ---
 
 ### 📫 Vamos nos conectar?
-[![LinkedIn](https://www.linkedin.com/in/vit%C3%B3ria-souza-558723342/)
+https://www.linkedin.com/in/vit%C3%B3ria-souza-558723342/
